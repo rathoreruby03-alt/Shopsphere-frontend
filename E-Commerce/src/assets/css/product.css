@@ -1,0 +1,52 @@
+.product-card {
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+
+    .product-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15) !important;
+    }
+
+
+    .product-card img {
+        transition: transform 0.3s ease;
+    }
+
+
+    .product-card:hover img {
+        transform: scale(1.05);
+    }
+
+
+    .product-card .card-title {
+        min-height: 50px;
+    }
+
+
+    .product-card .btn {
+        transition: all 0.3s ease;
+    }
+
+
+        .product-card .btn:hover {
+            transform: scale(1.03);
+        }
+
+
+.product-price {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+
+.rating {
+    font-size: 0.95rem;
+}
+
+.product-image {
+    height: 250px;
+    object-fit: cover;
+}
