@@ -1,4 +1,4 @@
-import { Routes, Route } from "react-router-dom";
+import { Routes, Route, useLocation } from "react-router-dom";
 
 // Common Components
 import Navbar from "./components/common/Navbar";
@@ -31,6 +31,9 @@ import AdminCustomers from "./admin/AdminCustomers";
 import AdminCustomerDetails from "./admin/AdminCustomerDetails";
 
 function AppRoutes() {
+  const location = useLocation();
+  const isAdminPage = location.pathname.startsWith("/admin");
+
   return (
     <>
       <Navbar />
@@ -198,7 +201,7 @@ function AppRoutes() {
         </Routes>
       </main>
 
-      <Footer />
+      {!isAdminPage && <Footer />}
     </>
   );
 }
